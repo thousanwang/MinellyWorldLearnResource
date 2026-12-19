@@ -1,0 +1,27 @@
+{
+  "latestVersionName": "0.7.2",
+  "latestVersionCode": 60,
+  "minimumVersionCode": 1,
+  "playStoreUrl": "",
+  "appStoreUrl": "",
+  "releaseNotesUrl": "https://www.thousan.com/minellylearn/",
+  "notes": [
+    {
+      "version": "0.7.2+60",
+      "date": "2026-12-19",
+      "zh-TW": [
+        "新增 37 組擴充情境，可在家長區「教材與容量」下載",
+        "已下載的情境有更新時，家長區會提醒"
+      ],
+      "en": [
+        "37 new scenes are available in Parents > Downloads and storage",
+        "Parents are notified when downloaded scenes have updates"
+      ]
+    }
+  ],
+  "scenes": {
+    "sequence": 2,
+    "catalog": "scenes-catalog.json",
+    "signature": "scenes-catalog.sig"
+  }
+}
