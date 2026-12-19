@@ -1,0 +1,1078 @@
+{
+  "format_version": "1.0",
+  "channel": "test",
+  "key_id": "scenes-test",
+  "sequence": 2,
+  "packs": [
+    {
+      "pack_id": "clothing-dressup-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 13767661,
+      "sha256": "33afe017780f070f860c547c22e99eb423236b4f02a7b4047f921586774eb097",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-dressup-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 13742039,
+      "sha256": "e7facd637cd37b1ae56f89e6105b5224b241f12a923712f07f5a739ad7e6be17",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-laundry-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4386122,
+      "sha256": "aa945bd1ece3eeed44a80bab5bf934cb65cae9f8cac66a0c0f8bbfb18de8b95a",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-laundry-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3965778,
+      "sha256": "5afa4f7420357360e67c7ae4036dc2601656e086d57904d8cf376efdf73c4c2e",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-pajama-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3727848,
+      "sha256": "86460e0617e7bd1c7afb10c8c6eae5a9c18360db896082f75e988779c78eb729",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-pajama-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3915829,
+      "sha256": "3e3d41e0a4ebb1c914f02c5d28633040b6e4d65cada61bfa3ebfb047fa93df1a",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-rain-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3927423,
+      "sha256": "798163882d16ff5611f69d7d507eac8fa617a85fc93a89dc74a00cdc2b08100d",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-rain-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 12458894,
+      "sha256": "f56d973ae5ced8931f2d078472a24e26dc7493d03632011be2ce462f63ff6db0",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-rain-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3848250,
+      "sha256": "bbd0e56134add55565143791c172fc5a1ee3a4453b79009dd1cede49d9a2dd4c",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-rain-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 12543968,
+      "sha256": "e549f13234a7d2beab43813bdaee55da4980b0bf73c234f3b4a9452eee6484f3",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-rainy-day-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4058730,
+      "sha256": "58a8204a781b8bfb6ab5ffbaf9a96cde75d490b1e8e0f81012140bf353f2a58f",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-rainy-day-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4133079,
+      "sha256": "0a0483982dffa7979411d1c90bed30ef90231cc9120c469cafd3ee9faa604dc5",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-season-change-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4191295,
+      "sha256": "7ff80021c4056df98ceafe09cdce8ac90a1ece95fba9c679d285762cdc2a9b09",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-season-change-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4227324,
+      "sha256": "90230a7f148f5223917200f1096efaf6582a3fdead51b57141d303203cb443d6",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-sports-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4421668,
+      "sha256": "886ff5ae470e67ff263a84df762214f4f1d770e48d9d8720413fbc1c3d344d49",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-sports-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4344065,
+      "sha256": "7c2a217519bdb42aa967ac61b939b1b3d201e471ffe2f1388047077ac8e0d65d",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-summer-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4204863,
+      "sha256": "250dc8ad23b7273170864aa8e71774c8e1b3a9e899ef1c8bd225e4602997c2d5",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-summer-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4357506,
+      "sha256": "59340e9847811c4a7d57a29959b7e38255de15ac062ad5082710ca73aff193ff",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-wardrobe-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 12999685,
+      "sha256": "929d6045dffdb00ec8a71d8924c7dcfc414b3e1e9ede06e6b803b86c40702e33",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "clothing-wardrobe-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 12886850,
+      "sha256": "6b897b1b2a27b20464583ae1075935681da0ea04b7ba61b39abab2ecb46ca04c",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-birthday-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5233226,
+      "sha256": "28bb471f9bad960b8ed1eef0d8a22fd4ddde1afc4a3bcb6103e0eff824338712",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-birthday-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5558040,
+      "sha256": "e8da69f80dc9440e7948900da17da375c2ba49c94e90ac0e2a35b00e735752f6",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6191849,
+      "sha256": "8346e7262fd6cc33a90eab9c2a1693aee5c0f6455195bb9b21307e1397f9c7d3",
+      "access": "free",
+      "product_ids": []
+    },
+    {
+      "pack_id": "food-juice-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3025404,
+      "sha256": "4ad538d89fde3cb3d2eb52079be0b81f798a5f958217473beccbb45dc1fb83ac",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-lunchbox-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4711272,
+      "sha256": "3f21c9fea8238472b6dfd57ea1e66e28771cdbb9ef73a6e2b2f4af23c13721fb",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-lunchbox-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4593672,
+      "sha256": "d266e20ba74cc8d07c881bc788fd015c310c4148643b886feb10ba4b2acd3a72",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-market-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3922961,
+      "sha256": "b3efaf89ce3152ded5b6b6c7efcb9d160f2df7f2b627b1b044add2476648c4cb",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-market-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 13110770,
+      "sha256": "33c507efc299269883d0c989075d8df5046accbb479e8a44aa9d3a0b6cd10ecf",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-market-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3972315,
+      "sha256": "83b75bf559c10bd737edd9eebd6f91bb5f88c88d3a385031da9d93b12d71e5d6",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-market-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 13249598,
+      "sha256": "1583c37004772e8c5b08e44e781910145544c1b02d51782db025077b4e2e5c2e",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-picnic-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3932007,
+      "sha256": "05b850b964dda6d244684685cf14fe733fd597ef7c15092c6cddf9617b4ea30b",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-picnic-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4027735,
+      "sha256": "9142d397b6119354ea7c99e365af3123671b715efc87460d12cb7430e2f4261d",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-salad-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3002213,
+      "sha256": "4901aeb47592548b1a56fb0301ec4a3563378eed5bffc15600cf3d0e27a83f40",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-salad-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3110095,
+      "sha256": "13c36cebc6a969a18812efa018c193f4d5188c078a4edeffaf67fa996850b445",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-snack-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6025088,
+      "sha256": "4a93a2c0654d2baa3419908cf9c03a2258dae89ade9025a8693d078f6f15202c",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-snack-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 11926297,
+      "sha256": "04daeda1ef818f1fe57f633b0c0ae7360549515ce04741f97f33c5db52c02a53",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-snack-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6088701,
+      "sha256": "2d5d7ce9716b0529613cdbb2b8de4a2c973f545a43d23b2806a1c0cf604f5f28",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-snack-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 12050819,
+      "sha256": "fcef432121d0b103ea00a090a2c4eaeb252b6fe1aac3200fa424490019b68b1a",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-tea-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5050995,
+      "sha256": "5b31581dd1f40bc0890d8b24811a5406823308d36065cfa65f43d39f44946e35",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-tea-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5246735,
+      "sha256": "a73c8e6d55a2eb1ab86c9b3385ca06336719a870f816f2da3550d80cee93108c",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "food-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6026428,
+      "sha256": "8f398c1d561df6cc36aa72b5ec131d580f3a9a9fe5d49d155d877bbfa6e66f17",
+      "access": "free",
+      "product_ids": []
+    },
+    {
+      "pack_id": "home-bedtime-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3584757,
+      "sha256": "8c531ae4cf74f3fda317d50dccdb7865159797b7e2223e4ef2569373beb9792d",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-bedtime-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3306694,
+      "sha256": "b46be142ee84219813af662e8c91fd36b68b0df834438605a2fec92778fce267",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-cleaning-day-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5380262,
+      "sha256": "c15f4025ac39f944031d24e987b5e15b59c4d240ccaff3916b8f90a4a143f1cc",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-cleaning-day-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4158707,
+      "sha256": "f2b0dd7367f23c53a8275480ddd8ff31d1d703905916bbfd5cefcba1449550e7",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-desk-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4879461,
+      "sha256": "f6ae7026b5f255865ca8fe4acb3fdd3e307b8a51181a9050d4b757fdb45b69a2",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-desk-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3757030,
+      "sha256": "ef3c7753ff07dbfa536417a37a52380b78a50f645e72fe3c5b3de3c87d42038b",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-living-room-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4967871,
+      "sha256": "e14d0006d2d5ee00bc6cba1f0c00fe20d2278b27cb964ee0b091d0b713dda513",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-living-room-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3745792,
+      "sha256": "fbf8a245b05c2ac3186bdb9cee6060bdfb6a87cbd94a494a078f0634e05f380d",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-room-tidy-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 11432061,
+      "sha256": "94fdcb616bd4f4b7df69c4d08b18551e63c803969f9348ba17959cadf362b430",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-room-tidy-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 11534120,
+      "sha256": "7b7ad74dcc7f255970b2634835dd3f32677f7f626c539db97051951b1451dbd7",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-school-bag-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 4617175,
+      "sha256": "4219959f37087207fc42755e74b6c2e8b1888cb72c5b8be30d06d1b383a073dc",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-school-bag-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3645992,
+      "sha256": "79a3b1e82be1704318cfda99a94e7ebf88c9fa54d7dc1dae551a09f7cc4ed570",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-toys-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 9726652,
+      "sha256": "2411025d1b5dac18e8ed44ff23e418e9db21251b2e4bb576f7860532ab86caf9",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-toys-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 10302103,
+      "sha256": "a90bbb043287d2b7ee9fa5ee33dbebbdb6f771d6054eb0049688994b5569900c",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-winter-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3879400,
+      "sha256": "d863d794dc3727472e23a4067099b882654e4340cf07a96286513997654bd238",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-winter-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 10786106,
+      "sha256": "13cab996297600ad244022adfed31d41239f508b849deca93dadf44b3e665c6c",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-winter-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 3861847,
+      "sha256": "bc8135e60a97b427b99871675592ce527327d7b0db5b264bbfd341a504d10b3e",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "home-winter-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 11302298,
+      "sha256": "828bd64b849dd0afd071085f4bfab7056d7bbfc9c6cbc24a291c7d1e2e67cd46",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-autumn-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5719881,
+      "sha256": "df9d06705a575eb694f00caa8a9bb0e4cf734da692bc0c216d52e06a918ddf18",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-autumn-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 13525019,
+      "sha256": "f4bc4e8a0d264587e19cfdcfbc02693c3e68c992201331c817af8a8e8e35cafa",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-autumn-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5565690,
+      "sha256": "cb5327e04df8bb112786f4396ec7f9ad79659f1ed06f9383c5fcbf61a98ab4ed",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-autumn-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 12783515,
+      "sha256": "8ec74255c76f775a554e67a014a4b629df688faaa2e08fefb9f517b0e6d14543",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-beach-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6612931,
+      "sha256": "92c13ef6a76c4c988e16a2d1633549f7ad0d5a7dd6fe320240322340580bf9d3",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-beach-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6177600,
+      "sha256": "dfdd37fa4c8be42a24abd4ce092edabf2ed8ac1f497721ff29efb1b049c80c2e",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-bike-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 7294760,
+      "sha256": "c8ebbc63e08b8f6a2b0cc989a479ecf5879e36365c4bcdef30fe3e855c530461",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-bike-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5957105,
+      "sha256": "c06dc38781e85cd8a8603b24ec354837f018489c1d33217d4a199ed8f5b009e7",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-bus-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 15836530,
+      "sha256": "1e8e483f29dcbb9a0e3527cb71fc80e76db6f86117470fd44c2bb9d85a09587e",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-bus-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 15234364,
+      "sha256": "ffdfec861bd72026faf9d2d9ea8916adcf02024822e170ac798a50655275163b",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-library-en-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6523095,
+      "sha256": "840ff03141e202cc0017210169fbe43d2e565969359b8121340e5dfc64fe4716",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-library-zh-age4-6",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5586800,
+      "sha256": "a684cab15cd5bfd262e7832643e1d44c18c42ee213d664d6d849a93d2b3be938",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-metro-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6520132,
+      "sha256": "32afcdbd8f0847d9401dee992e3db0ec0169c98fcfbaecc7f0408ea69d9e5be2",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-metro-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6703332,
+      "sha256": "977d3d67b2443631329dd91a06a578ea4a9d48bc4ad996b5bda1c4ef06b80b3d",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-park-en-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 14030051,
+      "sha256": "e76326c6c1a983670f8b00f7e7ed5af18e7998340799aa1d52ff0fbfdcc1dd95",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-park-zh-age9-10",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 13070967,
+      "sha256": "979215691ce82178cce3513dacda2bbd01d9d91895f3f145550f501c7283a0dc",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-train-en-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 6907885,
+      "sha256": "15afcb9f89356b006d884735b3909b8557251c1ad98c958fc0f211b169bcc40b",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    },
+    {
+      "pack_id": "travel-train-zh-age7-8",
+      "version": "1.0.0",
+      "min_app_version": "0.7.2",
+      "dependencies": [],
+      "bytes": 5737421,
+      "sha256": "86f3f17d49fd8ea2ccccd2a38fb39a8c82edc6e810b7a5cec09e70c2d425304f",
+      "access": "paid",
+      "product_ids": [
+        "trial.lifetime",
+        "trial.year",
+        "trial.month"
+      ]
+    }
+  ]
+}
