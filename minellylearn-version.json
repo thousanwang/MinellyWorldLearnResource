@@ -1,11 +1,45 @@
 {
-  "latestVersionName": "0.7.2",
-  "latestVersionCode": 60,
+  "latestVersionName": "1.1.1",
+  "latestVersionCode": 111,
   "minimumVersionCode": 1,
-  "playStoreUrl": "",
-  "appStoreUrl": "",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.thousan.minellyworldlearn",
+  "appStoreUrl": "https://apps.apple.com/app/id6849538871",
   "releaseNotesUrl": "https://www.thousan.com/minellylearn/",
   "notes": [
+    {
+      "version": "1.1.1+111",
+      "date": "2026-12-20",
+      "zh-TW": [
+        "App 下載檔案更小了，圖片和角色錄音維持原有品質。",
+        "42 個場景各有三種難度，共 126 組情境任務，繁中和英文都能玩。",
+        "更新後會保留學習進度、收藏、穿搭、自由創作作品和買斷權益。",
+        "已下載新版教材的情境可以繼續離線玩。從 1.0 版更新的家庭，可能需要在家長區重新下載部分教材。"
+      ],
+      "en": [
+        "The app is smaller to download, with the same image and voice recording quality.",
+        "All 42 scenes have three difficulty levels, with 126 activities available in both English and Traditional Chinese.",
+        "Your learning progress, collections, outfits, creations, and lifetime purchase carry over when you update.",
+        "Activities downloaded in version 1.1 still work offline. If you're updating from version 1.0, you may need to download some activities again in the Parents area."
+      ]
+    },
+    {
+      "version": "1.1.0+110",
+      "date": "2026-12-20",
+      "zh-TW": [
+        "新增 72 組情境任務，42 個場景都有三種難度，共 126 組，繁中和英文都能玩。",
+        "重玩同一個情境時，題目和選項順序會變化，讓孩子練習不同的問法。",
+        "家長可依星級和語言篩選教材，批次下載時可查看進度、暫停及續傳。",
+        "「我的收藏」和「自由創作」載入更快，也修正了小幫手穿鞋的位置。",
+        "更新後保留學習進度和買斷權益。部分教材需要重新下載。"
+      ],
+      "en": [
+        "We've added 72 activities. All 42 scenes now have three difficulty levels, for a total of 126 activities in both English and Traditional Chinese.",
+        "When children replay a scene, they can try different questions with the answer choices in a new order.",
+        "Parents can filter activities by star level and language, track download progress, and pause or resume a batch.",
+        "My Collection and Create load faster, and shoes now fit your helper's feet better.",
+        "Your progress and purchases carry over. You may need to download some activities again."
+      ]
+    },
     {
       "version": "0.7.2+60",
       "date": "2026-12-19",
